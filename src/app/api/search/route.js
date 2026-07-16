@@ -1,4 +1,4 @@
-import { fetchProductBySearch } from "../../../../lib/data-layer";
+import { fetchProductsBySearch } from "../../../../lib/data-layer";
 import { NextResponse } from "next/server";
 
 export async function GET(request) {

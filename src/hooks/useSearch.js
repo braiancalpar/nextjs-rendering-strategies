@@ -14,7 +14,7 @@ export const useSearch = () => {
     const term = searchTerm.trim();
 
     if (term?.length < 2) {
-      setResuts([]);
+      setResults([]);
       setError(null);
       setHasSearched(false);
       return;
@@ -33,7 +33,7 @@ export const useSearch = () => {
       }
 
       const data = await response.json();
-      setResuts(data);
+      setResults(data);
     } catch (error) {
       console.error("Erro na busca:", error);
       setError("Erro ao buscar produtos. Tente novamente.");
@@ -67,7 +67,7 @@ export const useSearch = () => {
         }
 
         const data = await response.json();
-        setResuts(data);
+        setResults(data);
       } catch (error) {
         console.error("Erro na busca:", error);
         setError("Erro ao buscar produtos. Tente novamente.");

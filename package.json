@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
-    "build:clean": "rm -rf .next && npm run build",
+    "build:clean": "rimraf .next && npm run build",
     "start": "next start",
     "lint": "eslint",
     "seed": "node ./scripts/seed-database.js"
@@ -23,6 +23,7 @@
     "@eslint/eslintrc": "^3",
     "dotenv": "^17.2.1",
     "eslint": "^9",
-    "eslint-config-next": "15.5.1"
+    "eslint-config-next": "15.5.1",
+    "rimraf": "^6.1.3"
   }
 }
